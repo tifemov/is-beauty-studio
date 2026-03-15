@@ -1,0 +1,36 @@
+/* Lokale Schriftarten – DSGVO-konform, kein Google-CDN */
+@font-face { font-family: 'Roboto'; font-weight: 300; font-style: normal; font-display: swap; src: url('/fonts/roboto-300.ttf') format('truetype'); }
+@font-face { font-family: 'Roboto'; font-weight: 500; font-style: normal; font-display: swap; src: url('/fonts/roboto-500.ttf') format('truetype'); }
+@font-face { font-family: 'Raleway'; font-weight: 300; font-style: normal; font-display: swap; src: url('/fonts/raleway-300.ttf') format('truetype'); }
+@font-face { font-family: 'Raleway'; font-weight: 500; font-style: normal; font-display: swap; src: url('/fonts/raleway-500.ttf') format('truetype'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 300; font-style: normal; font-display: swap; src: url('/fonts/cormorant-300.ttf') format('truetype'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 400; font-style: normal; font-display: swap; src: url('/fonts/cormorant-400.ttf') format('truetype'); }
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", sans-serif;
+  --font-heading: "Raleway", sans-serif;
+  --color-primary: #C4A882;
+  --color-secondary: #BAB9A7;
+  --color-shade1: #755F4A;
+  --color-shade2: #4D4738;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #000000;
+  color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
